@@ -1,21 +1,20 @@
 {
   "default-registry": {
     "kind": "git",
-    "baseline": "242ac6932a9cd2607332969129e9572516f28d65",
+    "baseline": "afa249f12f52ed8a3b919f195495ba8b330288d1",
     "repository": "https://github.com/microsoft/vcpkg.git"
   },
   "registries": [
     {
       "kind": "git",
       "repository": "https://github.com/carbonengine/vcpkg-registry.git",
-      "baseline": "06d8dfea23ad729869bc21271e27aeed8b328f53",
+      "baseline": "5bd61b061708f07bf39f5b1cab1be82ee2687f8f",
       "packages": [
         "python3",
         "carbon-*",
         "tracy",
         "greenlet",
         "ccp-debug-info",
-        "crashpad",
         "zlib"
       ]
     }
